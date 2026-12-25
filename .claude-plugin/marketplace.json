@@ -1,0 +1,16 @@
+{
+  "name": "code-moore",
+  "owner": {
+    "name": "Code Moore"
+  },
+  "plugins": [
+    {
+      "name": "quiet-pomodoro",
+      "source": "./plugins/quiet-pomodoro",
+      "description": "Plan today’s tasks and control the Quiet Pomodoro menu bar timer on your Mac. Requires the Quiet Mac app with local plugin access enabled."
+    }
+  ],
+  "metadata": {
+    "description": "Local Mac productivity plugins by Code Moore."
+  }
+}

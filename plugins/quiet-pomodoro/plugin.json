@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quiet-pomodoro",
+  "version": "0.3.0",
+  "description": "Plan today’s tasks and control the Quiet Pomodoro menu bar timer on your Mac. Requires the Quiet Mac app with local plugin access enabled.",
+  "author": {
+    "name": "Code Moore",
+    "url": "https://quietpomodoro.com/mac/"
+  },
+  "homepage": "https://quietpomodoro.com/mac/",
+  "repository": "https://github.com/code-moore/pomodoro-menu-bar",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "pomodoro",
+    "focus",
+    "timer",
+    "tasks",
+    "macos"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Quiet Pomodoro",
+        "shortDescription": "Plan tasks and run your Mac focus timer",
+        "longDescription": "Plan today’s tasks and control the Quiet Pomodoro menu bar timer on your Mac. Requires the Quiet Mac app with local plugin access enabled.",
+        "developerName": "Code Moore",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://quietpomodoro.com/mac/",
+        "privacyPolicyURL": "https://quietpomodoro.com/mac/privacy/",
+        "defaultPrompt": [
+          "What’s left on my Quiet task list today?",
+          "Add a 25-minute task called Draft proposal in Quiet and start it.",
+          "Pause my Quiet timer."
+        ],
+        "brandColor": "#EC8A33",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
