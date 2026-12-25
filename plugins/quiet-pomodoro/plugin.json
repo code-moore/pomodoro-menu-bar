@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "quiet-pomodoro",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Plan today’s tasks and control the Quiet Pomodoro menu bar timer on your Mac. Requires the Quiet Mac app with local plugin access enabled.",
   "author": {
     "name": "Code Moore",
@@ -37,8 +37,8 @@
           "Pause my Quiet timer."
         ],
         "brandColor": "#EC8A33",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "composerIcon": "./.claude-plugin/icon.png",
+        "logo": "./.claude-plugin/icon.png"
       }
     }
   }

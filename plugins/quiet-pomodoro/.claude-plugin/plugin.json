@@ -1,6 +1,6 @@
 {
   "name": "quiet-pomodoro",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Plan today’s tasks and control the Quiet Pomodoro menu bar timer on your Mac. Requires the Quiet Mac app with local plugin access enabled.",
   "author": {
     "name": "Code Moore",
@@ -15,9 +15,5 @@
     "timer",
     "tasks",
     "macos"
-  ],
-  "icon": "./assets/icon.png",
-  "network": {
-    "hosts": []
-  }
+  ]
 }

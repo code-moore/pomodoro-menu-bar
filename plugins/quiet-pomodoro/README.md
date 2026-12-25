@@ -13,14 +13,14 @@ For a local checkout, run the following commands from the repository root for yo
 **Codex**
 
 ```sh
-codex plugin marketplace add "$PWD"
+codex plugin marketplace add ./
 codex plugin add quiet-pomodoro@code-moore
 ```
 
 **Claude Code**
 
 ```sh
-claude plugin marketplace add "$PWD"
+claude plugin marketplace add ./
 claude plugin install quiet-pomodoro@code-moore
 ```
 
